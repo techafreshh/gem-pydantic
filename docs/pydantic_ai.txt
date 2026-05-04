@@ -1,0 +1,6 @@
+Pydantic AI is a Python agent framework designed to make it less painful to build production grade applications with Generative AI.
+
+It is model-agnostic, supporting OpenAI, Anthropic, Gemini, and more.
+It uses Pydantic for validation and structured output.
+It supports Dependency Injection for tool state management.
+It has a built-in 'ModelRetry' exception for recovering from common LLM errors.

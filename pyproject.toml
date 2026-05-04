@@ -5,9 +5,13 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "fastembed>=0.8.0",
     "httpx>=0.28.1",
+    "logfire[pydantic-ai]>=4.32.0",
     "psycopg[binary]>=3.3.3",
     "pydantic-ai>=1.81.0",
     "python-dotenv>=1.2.2",
+    "qdrant-client>=1.17.1",
+    "requests>=2.33.1",
     "rich>=15.0.0",
 ]

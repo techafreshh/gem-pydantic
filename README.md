@@ -1,0 +1,1 @@
+Tell it to read all the agents code in the root folder and then create a readme summary of all the agents and how they work. and what they do to create a sort of skills for a larger agent to use.

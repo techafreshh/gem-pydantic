@@ -1,0 +1,6 @@
+Qdrant is a high-performance vector database and vector similarity search engine. 
+It provides a production-ready service with a convenient API to store, search, and manage points (vectors) with an additional payload.
+
+Qdrant is written in Rust, which makes it fast and reliable even under high load.
+It supports advanced filtering and payload-based search.
+It can be run locally via Docker or used as a cloud service.

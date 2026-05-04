@@ -1,3 +1,4 @@
+from rich.markdown import Markdown
 import os
 import httpx
 import psycopg
@@ -97,7 +98,7 @@ def main():
             result = agent.run_sync(user_query, deps=mock_db)
             
             console.print("\n[bold green]Agent Response:[/bold green]")
-            console.print(Panel(result.output, title="Customer Support", border_style="cyan"))
+            console.print(Panel(Markdown(result.output), title="Customer Support", border_style="cyan"))
         
     except Exception as e:
         console.print(f"\n[bold red]Error:[/bold red] {e}")
